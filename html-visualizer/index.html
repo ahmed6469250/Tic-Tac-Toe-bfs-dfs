@@ -1,31 +1,54 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css" />
-    <title>Document</title>
-  </head>
-  <body>
-    <table class="board">
-      <tr>
-        <td class="00"></td>
-        <td class="01"></td>
-        <td class="02"></td>
-      </tr>
-      <tr>
-        <td class="10"></td>
-        <td class="11"></td>
-        <td class="12"></td>
-      </tr>
-      <tr>
-        <td class="20"></td>
-        <td class="21"></td>
-        <td class="22"></td>
-      </tr>
-    </table>
-    <button class="strbtn">start</button>
-    <button>Restart</button>
-    <script type="module" src="index.js"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic-Tac-Toe with BFS and DFS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Tic-Tac-Toe</h1>
+    <p id="status">Press Start to begin.</p>
+
+    <div class="board" aria-label="Tic-Tac-Toe board">
+      <button class="cell" data-index="0" aria-label="Top left"></button>
+      <button class="cell" data-index="1" aria-label="Top middle"></button>
+      <button class="cell" data-index="2" aria-label="Top right"></button>
+      <button class="cell" data-index="3" aria-label="Middle left"></button>
+      <button class="cell" data-index="4" aria-label="Center"></button>
+      <button class="cell" data-index="5" aria-label="Middle right"></button>
+      <button class="cell" data-index="6" aria-label="Bottom left"></button>
+      <button class="cell" data-index="7" aria-label="Bottom middle"></button>
+      <button class="cell" data-index="8" aria-label="Bottom right"></button>
+    </div>
+
+    <div class="controls">
+      <button id="start">Start</button>
+      <button id="restart">Restart</button>
+      <button id="undo">Undo</button>
+      <button id="hint">Hint</button>
+    </div>
+
+    <section>
+      <h2>Scoreboard</h2>
+      <p>X wins: <span id="x-score">0</span></p>
+      <p>O wins: <span id="o-score">0</span></p>
+      <p>Draws: <span id="draw-score">0</span></p>
+    </section>
+
+    <section>
+      <h2>Search Algorithms</h2>
+      <div class="controls">
+        <button id="run-bfs">Run BFS</button>
+        <button id="run-dfs">Run DFS</button>
+      </div>
+      <p>BFS states visited: <span id="bfs-count">-</span></p>
+      <p>DFS states visited: <span id="dfs-count">-</span></p>
+    </section>
+  </main>
+
+  <script src="../testingbfsdfs.js"></script>
+  <script src="index.js"></script>
+</body>
 </html>
