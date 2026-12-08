@@ -1,3 +1,9 @@
+/*
+BFS visits boards level by level using a queue. DFS follows one path as far as possible using a stack before going back.
+
+The visited Set prevents the same board from being counted more than once. It stores each board as a JSON string.
+*/
+
 // BFS and DFS for Tic-Tac-Toe boards.
 // A board is an array of 9 values: "x", "o", or null.
 
@@ -79,4 +85,11 @@ function dfs(startBoard) {
   }
 
   return visited.size;
+}
+
+if (typeof window === "undefined") {
+  const empty = Array(9).fill(null);
+  const sample = ["x", "x", null, null, "o", "o", null, null, null];
+  console.log("Empty:", bfs(empty), dfs(empty));
+  console.log("Sample:", bfs(sample), dfs(sample));
 }
