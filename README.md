@@ -1,11 +1,14 @@
- Tic Tac Toe
+# Homework 5 - Tic Tac Toe
 
-Start and restart buttons reset the board. X and O take turns until someone wins or the game ends in a draw. Players cannot make moves after the game ends.
+Features I chose:
+- Undo with a stack
+- Hint using BFS
+- Scoreboard with Reset Scores
 
-BFS uses a queue and DFS uses a stack. Both buttons show how many different board states were visited.
+## Part 1B
 
-The three features I added:
-- Undo: undoes the previous move.
-- Hint: helps suggest a move.
-- Scoreboard: keeps track of wins and draws.
+BFS visits boards level by level using a queue. DFS follows one path as far as possible using a stack before going back.
 
+The visited Set prevents the same board from being counted more than once. It stores each board as a JSON string.
+
+Open html-visualizer/index.html in a browser to play. Run node testingbfsdfs.js to check the search counts.
