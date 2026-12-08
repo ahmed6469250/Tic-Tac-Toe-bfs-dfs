@@ -1,14 +1,62 @@
 body {
   font-family: Arial, sans-serif;
-  background-color: #cf3737;
+  background: #f4f4f4;
+  color: #222;
+  text-align: center;
+  margin: 30px 12px;
 }
 
-table {
-  border: 1px solid black;
+main {
+  max-width: 420px;
+  margin: 0 auto;
 }
 
-td {
-  border: 1px solid black;
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 5px;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+.cell {
   width: 100px;
   height: 100px;
+  font-size: 42px;
+  font-weight: bold;
+  background: white;
+  border: 2px solid #333;
+  cursor: pointer;
+}
+
+.cell:disabled {
+  color: #222;
+  cursor: default;
+}
+
+.cell.hint {
+  background: #fff2a8;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+button:not(.cell) {
+  padding: 9px 14px;
+  cursor: pointer;
+}
+
+section {
+  margin-top: 22px;
+  padding-top: 8px;
+  border-top: 1px solid #ccc;
+}
+
+section p {
+  margin: 6px;
 }
